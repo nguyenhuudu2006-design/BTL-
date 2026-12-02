@@ -1,8 +1,3 @@
-/*
- * PROJECT: TRAM QUAN TRAC MOI TRUONG + DONG HO DS1307 + DEN NGAY/DEM
- * Trinh bien dich: MPLAB XC8 v3.10
- * Vi dieu khien: PIC16F877A @ Thach anh 20MHz (HS Mode)
- *
  * PHAN CONG CHAN:
  * - Chan 2  (RA0 / AN0): Quang tro LDR1 (LDR len +5V, R2=10k xuong GND)
  * - Chan 8  (RE0)      : LED bao dong D1 (qua R15 = 220 Ohm)
@@ -19,7 +14,6 @@
  * - Dong 4 (y=37): Anh sang: NGAY (84%)
  * - Dong 5 (y=47): Trang thai / Canh bao Nhiet do (hoac Do am)
  * - Dong 6 (y=56): Canh bao Do am (khi vuot nguong CA nhiet do & do am cung luc)
- */
 
 #pragma config FOSC = HS
 #pragma config WDTE = OFF
